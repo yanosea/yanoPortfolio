@@ -1,16 +1,16 @@
 {
   "version": "5",
   "specifiers": {
-    "npm:@cloudflare/workers-types@^4.20251209.0": "4.20251209.0"
+    "npm:@cloudflare/workers-types@5": "5.20261216.1"
   },
   "npm": {
-    "@cloudflare/workers-types@4.20251209.0": {
-      "integrity": "sha512-O+cbUVwgb4NgUB39R1cITbRshlAAPy1UQV0l8xEy2xcZ3wTh3fMl9f5oBwLsVmE9JRhIZx6llCLOBVf53eI5xA=="
+    "@cloudflare/workers-types@5.20261216.1": {
+      "integrity": "sha512-/mL94z0tfDmCqzcRegW8hJ/O8R8qMXXcTISmmmbWWVg7+t3m9O7s4h9o+NeIES5ZQH1i7C/rx6jg4Z4W5AgATw=="
     }
   },
   "workspace": {
     "dependencies": [
-      "npm:@cloudflare/workers-types@^4.20251209.0"
+      "npm:@cloudflare/workers-types@5"
     ]
   }
 }
